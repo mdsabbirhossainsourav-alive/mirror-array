@@ -1,4 +1,4 @@
-# Given two numbers N
+ Given two numbers N
 , M
  and a 2D array of size N
  * M
